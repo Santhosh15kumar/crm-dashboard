@@ -2,6 +2,10 @@
 
 A responsive CRM dashboard built with Angular 22, TypeScript, and SCSS. The project uses standalone components and stores customer records in the current browser's LocalStorage. It does not connect to a backend.
 
+## Visual direction
+
+The interface takes color inspiration from Yoroflow's public site stylesheets without using its branding or assets. The primary sampled stylesheet colors are `#0265FF` (28 occurrences), `#7638FF` (6), and `#5445FF` (5) in [`style.css`](https://www.yoroflow.com/css/style.css); the homepage stylesheet also includes `#0378FF` and `#6CBDFF` in [`homepagesytle.css`](https://www.yoroflow.com/css/homepagesytle.css). Counts reflect literal HEX occurrences in the public CSS fetched on 2026-12-12, not an official brand token declaration.
+
 ## Getting started
 
 ### Requirements

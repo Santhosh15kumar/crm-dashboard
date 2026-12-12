@@ -9,7 +9,7 @@ max-width: 100%;
 .customer-panel__header h2 { margin: 0; color: #253247; font-size: 14px; font-weight: 700; }
 .customer-panel__header p { margin: 5px 0 0; color: #98a1af; font-size: 10px; }
 .record-count { padding: 3px 7px; border-radius: 10px; background: #f0f1ff; color: #5b64d4; font-size: 9px; font-weight: 700; }
-.add-customer { display: inline-flex; min-height: 40px; align-items: center; gap: 7px; padding: 0 14px; border: 0; border-radius: 8px; background: var(--color-brand); color: #fff; font-size: 12px; font-weight: 650; box-shadow: 0 4px 10px rgb(101 71 199 / 16%); transition: background 140ms ease, transform 140ms ease; }
+.add-customer { display: inline-flex; min-height: 40px; align-items: center; gap: 7px; padding: 0 14px; border: 0; border-radius: 8px; background: var(--color-brand); color: #fff; font-size: 12px; font-weight: 650; box-shadow: 0 4px 10px rgb(2 101 255 / 16%); transition: background 140ms ease, transform 140ms ease; }
 .add-customer:hover { transform: translateY(-1px); background: var(--color-brand-strong); }
 .add-customer span { font-size: 16px; line-height: 1; }
 .table-toolbar { gap: 10px; padding: 12px 22px; border-block: 1px solid #f0f2f5; }

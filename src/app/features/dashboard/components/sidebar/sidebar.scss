@@ -18,7 +18,7 @@
 
 .sidebar--open { transform: translateX(0); visibility: visible; }
 .brand { display: flex; align-items: center; gap: 10px; padding: 0 8px; color: #fff; text-decoration: none; }
-.brand__mark { display: grid; width: 36px; height: 36px; place-items: center; border-radius: 12px; background: linear-gradient(145deg, #f4a04a, #ec7535); color: #fff; font-size: 19px; font-weight: 750; box-shadow: 0 5px 14px rgb(241 138 56 / 25%); }
+.brand__mark { display: grid; width: 36px; height: 36px; place-items: center; border-radius: 12px; background: linear-gradient(145deg, #0265ff, #7638ff); color: #fff; font-size: 19px; font-weight: 750; box-shadow: 0 5px 14px rgb(2 101 255 / 25%); }
 .brand__name { font-size: 17px; font-weight: 750; letter-spacing: -.6px; }
 .brand__name span { margin-left: 5px; color: #b7c4d7; font-size: 10px; letter-spacing: 1px; }
 .workspace-switcher { display: flex; align-items: center; gap: 10px; margin: 31px 0 30px; padding: 10px; border: 1px solid rgb(255 255 255 / 13%); border-radius: 10px; background: rgb(255 255 255 / 5%); }
@@ -32,7 +32,7 @@
 .navigation__label { margin: 0 10px 7px; color: #91a1b9; font-size: 10px; font-weight: 700; letter-spacing: .9px; text-transform: uppercase; }
 .navigation__link { display: flex; min-height: 44px; align-items: center; gap: 12px; padding: 0 11px; border-radius: 9px; color: #c2cddd; font-size: 12px; font-weight: 550; text-decoration: none; transition: background 140ms ease, color 140ms ease; }
 .navigation__link:hover { background: rgb(255 255 255 / 8%); color: #fff; }
-.navigation__link--active { background: #6547c7; color: #fff; font-weight: 650; box-shadow: 0 5px 14px rgb(0 0 0 / 15%); }
+.navigation__link--active { background: #0265ff; color: #fff; font-weight: 650; box-shadow: 0 5px 14px rgb(0 0 0 / 15%); }
 .navigation__icon { display: grid; width: 18px; height: 18px; place-items: center; }
 .navigation__icon svg { width: 17px; height: 17px; fill: none; stroke: currentColor; stroke-linecap: round; stroke-linejoin: round; stroke-width: 1.6; }
 .navigation__count { margin-left: auto; padding: 3px 7px; border-radius: 10px; background: #f1f3f6; color: #727d8d; font-size: 10px; }
