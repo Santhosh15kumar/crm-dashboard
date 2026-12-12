@@ -1,18 +1,20 @@
 @use './app/features/dashboard/components/customer-table/customer-table';
 
 :root {
-  --color-brand: #5964dc;
-  --color-text: #1d2a3d;
-  --color-text-muted: #8994a5;
-  --color-border: #e9edf2;
+  --color-brand: #6547c7;
+  --color-brand-strong: #5032ad;
+  --color-accent: #f18a38;
+  --color-text: #172c4b;
+  --color-text-muted: #687991;
+  --color-border: #e5eaf1;
   --color-surface: #fff;
-  --color-canvas: #f7f8fb;
-  --radius-card: 11px;
-  --shadow-card: 0 2px 5px rgb(27 39 60 / 2%);
-  --sidebar-width: 252px;
+  --color-canvas: #f5f7fa;
+  --radius-card: 14px;
+  --shadow-card: 0 8px 24px rgb(24 43 71 / 5%);
+  --sidebar-width: 264px;
 
   color-scheme: light;
-  font-family: Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
   font-synthesis: none;
   text-rendering: optimizeLegibility;
   -webkit-font-smoothing: antialiased;

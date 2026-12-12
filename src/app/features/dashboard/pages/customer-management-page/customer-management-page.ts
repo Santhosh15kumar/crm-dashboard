@@ -87,7 +87,7 @@ export class CustomerManagementPage {
 
   protected deleteCustomer(customer: Customer): void {
     if (typeof window === 'undefined') return;
-    const confirmed = window.confirm(`Delete ${customer.name} from the current in-memory list? Changes reset when you reload.`);
+    const confirmed = window.confirm(`Delete ${customer.name} from your customer records? This action cannot be undone.`);
     if (confirmed) this.customerService.delete(customer.id);
   }
 

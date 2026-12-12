@@ -9,7 +9,8 @@ max-width: 100%;
 .customer-panel__header h2 { margin: 0; color: #253247; font-size: 14px; font-weight: 700; }
 .customer-panel__header p { margin: 5px 0 0; color: #98a1af; font-size: 10px; }
 .record-count { padding: 3px 7px; border-radius: 10px; background: #f0f1ff; color: #5b64d4; font-size: 9px; font-weight: 700; }
-.add-customer { display: inline-flex; min-height: 34px; align-items: center; gap: 7px; padding: 0 11px; border: 0; border-radius: 7px; background: #5964dc; color: #fff; font-size: 10px; font-weight: 600; }
+.add-customer { display: inline-flex; min-height: 40px; align-items: center; gap: 7px; padding: 0 14px; border: 0; border-radius: 8px; background: var(--color-brand); color: #fff; font-size: 12px; font-weight: 650; box-shadow: 0 4px 10px rgb(101 71 199 / 16%); transition: background 140ms ease, transform 140ms ease; }
+.add-customer:hover { transform: translateY(-1px); background: var(--color-brand-strong); }
 .add-customer span { font-size: 16px; line-height: 1; }
 .table-toolbar { gap: 10px; padding: 12px 22px; border-block: 1px solid #f0f2f5; }
 .table-search, .status-filter { display: flex; height: 34px; align-items: center; padding: 0 9px; border: 1px solid #e7ebf0; border-radius: 7px; }
@@ -17,7 +18,7 @@ max-width: 100%;
 .table-search svg { width: 15px; flex: 0 0 auto; fill: none; stroke: currentColor; stroke-linecap: round; stroke-width: 1.7; }
 .table-search input, .status-filter select { border: 0; outline: 0; background: transparent; }
 .table-search:focus-within, .status-filter:focus-within { outline: 3px solid #7b83ed; outline-offset: 2px; }
-.table-search input { width: 100%; min-width: 0; color: #334056; font-size: 10px; }
+.table-search input { width: 100%; min-width: 0; color: #334056; font-size: 13px; }
 .table-search input::placeholder { color: #a2aab6; }
 .status-filter { gap: 7px; color: #7d8899; }
 .status-filter__label { font-size: 9px; }
@@ -33,12 +34,12 @@ th button span { color: #b2b9c3; font-size: 12px; }
 th button:hover { color: #545fd2; }
 tbody tr { border-top: 1px solid #f0f2f5; }
 tbody tr:hover { background: #fcfcfe; }
-td { height: 60px; padding: 8px 16px; color: #455267; font-size: 10px; white-space: nowrap; }
+td { height: 68px; padding: 8px 16px; color: #455267; font-size: 12px; white-space: nowrap; }
 .customer-identity { display: flex; align-items: center; gap: 10px; }
 .customer-avatar { display: grid; width: 31px; height: 31px; flex: 0 0 auto; place-items: center; border-radius: 50%; background: #eef0ff; color: #5a62c9; font-size: 9px; font-weight: 700; }
 .customer-identity__details { display: grid; gap: 4px; }
-.customer-identity__details strong { color: #29364a; font-size: 10px; font-weight: 650; }
-.customer-identity__details small { color: #9ba4b2; font-size: 9px; }
+.customer-identity__details strong { color: #29364a; font-size: 12px; font-weight: 650; }
+.customer-identity__details small { color: #7b899d; font-size: 11px; }
 .company-name { color: #586579; font-weight: 550; }
 .status-badge { display: inline-flex; align-items: center; gap: 5px; padding: 4px 8px; border-radius: 10px; font-size: 9px; font-weight: 600; text-transform: capitalize; }
 .status-badge::before { width: 5px; height: 5px; border-radius: 50%; background: currentColor; content: ''; }

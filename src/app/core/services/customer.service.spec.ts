@@ -21,7 +21,20 @@ describe('CustomerService', () => {
     service.initialize();
 
     expect(service.getAll()).toHaveLength(12);
+    expect(service.getAll().map(({ name }) => name)).toContain('Olivia Bennett');
     expect(service.persistenceWarning()).toBeNull();
+  });
+
+  it('keeps a user-cleared directory empty after it is reloaded', () => {
+    for (const customer of service.getAll()) service.delete(customer.id);
+    expect(service.getAll()).toEqual([]);
+
+    TestBed.resetTestingModule();
+    TestBed.configureTestingModule({ providers: [CustomerService] });
+    service = TestBed.inject(CustomerService);
+    service.initialize();
+
+    expect(service.getAll()).toEqual([]);
   });
 
   it('falls back to mock records for empty storage values', () => {

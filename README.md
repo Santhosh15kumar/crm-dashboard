@@ -29,7 +29,7 @@ Open `http://localhost:4200/` in a browser.
 - Customer directory at `/customers` with case-insensitive search by name or email, status filtering, name/date sorting, and an empty state with a clear-filters action.
 - Customer CRUD using a Reactive Forms modal: add, edit, and delete with confirmation. Required fields, email format, and field length are validated.
 - Customer changes update dashboard metrics immediately and are saved to LocalStorage. Valid stored records are loaded during browser application initialization.
-- Missing storage starts with typed sample records. Empty, malformed, or invalid stored data falls back to sample records and shows a warning. A valid empty array is treated as an intentionally empty directory. Storage write failures keep changes in the current session and display a warning.
+- Missing storage starts with 12 fictional sample records. Malformed or invalid stored data falls back to sample records and shows a warning without replacing the stored value. A valid empty array is treated as an intentionally empty directory, including after every record is deleted. Storage write failures keep changes in the current session and display a warning.
 - Reports and Settings routes currently display placeholder pages.
 - Accessible labels, semantic page structure, keyboard-operable controls, and responsive layouts.
 
@@ -58,6 +58,7 @@ LocalStorage is browser-local and tied to the current browser profile. It is not
 The project uses the Angular unit-test builder with Vitest and jsdom. Tests cover:
 
 - Customer service create, update, delete, stored data loading, malformed/invalid storage, and storage write failure.
+- Preserving an intentionally empty customer list after reload.
 - Customer directory search, status filtering, combined filters, sorting, and empty-state clearing.
 - Dashboard KPI calculations and updates as customer records change.
 - Customer form validation, normalized submission, edit prefilling, and reset behavior.
